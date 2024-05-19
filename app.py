@@ -9,7 +9,7 @@ pipe.to('cuda')
 
 @spaces.GPU
 def generate(prompt):
-    return pipe(prompt).images
+    return pipe(prompt, num_inference_steps=25).images
 
 gr.Interface(
     fn=generate,
