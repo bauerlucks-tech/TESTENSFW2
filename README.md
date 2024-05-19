@@ -1,5 +1,5 @@
 ---
-title: Text-to-Image Gradio Template
+title: TheMistoAI MistoLine
 emoji: 🖼
 colorFrom: purple
 colorTo: red
