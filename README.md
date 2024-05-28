@@ -1,6 +1,6 @@
 ---
-title: TheMistoAI MistoLine
-emoji: 🖼
+title: UnfilteredAI-NSFW-gen-v2
+emoji: 👀
 colorFrom: purple
 colorTo: red
 sdk: gradio
