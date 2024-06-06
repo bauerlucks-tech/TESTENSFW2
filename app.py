@@ -43,7 +43,7 @@ def generate(prompt, negative_prompt, num_inference_steps, guidance_scale, width
     prompt_embeds, neg_prompt_embeds = build_embeddings(prompt, negative_prompt)
     return pipe(
         prompt_embeds=prompt_embeds,
-        negative_prompt_embeds=negative_prompt_embeds,
+        negative_prompt_embeds=neg_prompt_embeds,
         num_inference_steps=num_inference_steps,
         guidance_scale=guidance_scale,
         width=width,
