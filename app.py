@@ -21,7 +21,7 @@ compel = Compel(
 )
 
 
-@spaces.GPU
+@spaces.GPU(duration=120)
 def generate(prompt, negative_prompt, num_inference_steps, guidance_scale, width, height, num_samples):
     embeds, pooled = compel(prompt)
     neg_embeds, neg_pooled = compel(negative_prompt)
