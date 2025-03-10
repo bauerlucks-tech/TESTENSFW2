@@ -42,8 +42,7 @@ gr.Interface(
     fn=generate,
     inputs=[
         gr.Text(label="Prompt"),
-        gr.Text("(low quality, worst quality:1.2), very displeasing, 3d, watermark, signature, ugly, poorly drawn, (deformed | distorted | disfigured:1.3), bad anatomy, wrong anatomy, extra limb, missing limb, floating limbs, mutated hands and fingers:1.4, disconnected limbs, blurry, amputation.
-", label="Negative Prompt"),
+        gr.Text("(low quality, worst quality:1.2), very displeasing, 3d, watermark, signature, ugly, poorly drawn, (deformed | distorted | disfigured:1.3), bad anatomy, wrong anatomy, extra limb, missing limb, floating limbs, mutated hands and fingers:1.4, disconnected limbs, blurry, amputation.", label="Negative Prompt"),
         gr.Number(60, label="Number inference steps"),
         gr.Number(7, label="Guidance scale"),
         gr.Number(1024, label="Width"),
