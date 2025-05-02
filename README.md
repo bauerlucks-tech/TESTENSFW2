@@ -1,6 +1,6 @@
 ---
-title: UnfilteredAI-NSFW-gen-v2
-emoji: 👀
+title: Unfiltered AI NSFW Image generation
+emoji: ⚡️
 colorFrom: purple
 colorTo: red
 sdk: gradio
