@@ -27,8 +27,6 @@ default_negative_prompt = "(low quality, worst quality:1.2), very displeasing, 3
 # Example prompts
 example_prompts = [
     ["a beautiful woman in a summer dress at the beach, golden sunset, professional photography, 8k", default_negative_prompt, 40, 7.5, 1024, 1024, 4],
-    ["portrait of a cyberpunk character, highly detailed, neon lights, futuristic cityscape in background, 8k, ultra realistic", default_negative_prompt, 50, 8.0, 768, 1024, 4],
-    ["detailed fantasy art of magical forest with fairies, ethereal lighting, mystical atmosphere", default_negative_prompt, 60, 7.0, 1024, 768, 4],
     ["photorealistic portrait of a stunning model, studio lighting, fashion photography", default_negative_prompt, 45, 7.0, 1024, 1024, 4],
 ]
 
@@ -111,7 +109,7 @@ css = """
 with gr.Blocks(css=css, theme=gr.themes.Soft()) as demo:
     gr.HTML("""
     <div class="header">
-        <h1>🎨 Unfiltered AI NSFW-gen-v2 Image Generator</h1>
+        <h1>🎨 Unfiltered AI NSFW Image Generator</h1>
         <p>Enter creative prompts and generate high-quality images.</p>
     </div>
     """)
