@@ -6,7 +6,7 @@ from compel import Compel, ReturnedEmbeddingsType
 from diffusers import DiffusionPipeline
 
 # Load model
-model_name = os.environ.get('MODEL_NAME', 'UnfilteredAI/NSFW-gen-v2')
+model_name = os.environ.get('MODEL_NAME', 'UnfilteredAI/NSFW-gen-v2.1')
 pipe = DiffusionPipeline.from_pretrained(
     model_name,
     torch_dtype=torch.float16
