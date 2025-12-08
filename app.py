@@ -108,11 +108,23 @@ css = """
 # Gradio interface
 with gr.Blocks(css=css, theme=gr.themes.Soft()) as demo:
     gr.HTML("""
-    <div class="header">
-        <h1>🎨 Unfiltered AI NSFW Image Generator</h1>
-        <p>Enter creative prompts and generate high-quality images.</p>
+    <style>
+        .gradio-container {
+            background: linear-gradient(135deg, #fef9f3 0%, #f0e6fa 50%, #e6f0fa 100%) !important;
+        }
+        footer {display: none !important;}
+    </style>
+    <div style="text-align: center; margin-bottom: 20px;">
+        <h1 style="color: #6b5b7a; font-size: 2.2rem; font-weight: 700; margin-bottom: 0.3rem;">
+            🎨 Unfiltered AI NSFW Image Generator
+        </h1>
+        <p style="color: #8b7b9b; font-size: 1rem;">Enter creative prompts and generate high-quality images.</p>
+        <div style="margin-top: 10px;">
+            <a href="https://huggingface.co/spaces/Heartsync/FREE-NSFW-HUB" target="_blank"><img src="https://img.shields.io/static/v1?label=FREE&message=NSFW%20HUB&color=%230000ff&labelColor=%23800080&logo=huggingface&logoColor=white&style=for-the-badge" alt="badge"></a>
+        </div>
     </div>
     """)
+
     
     with gr.Row():
         with gr.Column(scale=2):
